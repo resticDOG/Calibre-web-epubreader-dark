@@ -38,8 +38,18 @@ const fontSize = "1.2rem";
     document.querySelectorAll("#titlebar a").forEach((e) => {
       e.setAttribute("style", `color: ${fontColor}`);
     });
-    reader.book.rendition.themes.override("color", fontColor);
-    reader.book.rendition.themes.fontSize(fontSize);
+    if (
+      typeof reader !== "undefined" &&
+      reader &&
+      reader.book &&
+      reader.book.rendition &&
+      reader.book.rendition.themes
+    ) {
+      reader.book.rendition.themes.override("color", fontColor);
+      reader.book.rendition.themes.fontSize(fontSize);
+    } else {
+      console.warn("[calibre-web-dark] reader object not found or incomplete");
+    }
     console.log("[calibre-web-dark] Launched");
   });
 })();

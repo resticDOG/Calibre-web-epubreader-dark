@@ -1,0 +1,21 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "给calibre-web增加黑暗模式, 修改背景色, 修改所有UI菜单的黑暗模式颜色适配 ![截图](./assets/screenshot.png)",
+  "main": "calibre-web-epubreader.user.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/resticDOG/Calibre-web-epubreader-dark.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/resticDOG/Calibre-web-epubreader-dark/issues"
+  },
+  "homepage": "https://github.com/resticDOG/Calibre-web-epubreader-dark#readme"
+}
